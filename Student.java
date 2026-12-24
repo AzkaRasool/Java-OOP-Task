@@ -1,25 +1,7 @@
-public class Student{
+public class Student implements Multiply{
 
-  int id;
-  String name;
-  int completedCredits;
 
-public void addCredits(int amount){
-    this.completedCredits+=amount;
+public int multiply(int a,int b){
+return a*b;
 }
-
-public void printSummary(){
-
-System.out.println("ID:"+id);
-System.out.println("Name:"+name);
-System.out.println("Credits:"+completedCredits);
-
-
-
- public void rename(String name){
-   this.name=name;
-}
-
-
-
 }
